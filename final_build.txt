@@ -1,0 +1,46 @@
+﻿Starting LabSphere - Laboratory Test Results Portal...
+Compiling...
+.\run.bat : src\main\ja
+va\labsphere\ui\panels\
+TestCatalogPanel.java:1
+30: error: 'try' 
+without 'catch', 
+'finally' or resource 
+declarations
+At line:1 char:63
++ ... ame java -Force 
+-ErrorAction 
+SilentlyContinue; 
+.\run.bat 2>&1 | Out-F 
+...
++                      
+                       
+       ~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (src\main\java   
+ \l...ce declaratio    
+ns:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+            try {
+            ^
+src\main\java\labsphere
+\ui\panels\TestCatalogP
+anel.java:172: error: 
+'else' without 'if'
+        } else {
+          ^
+src\main\java\labsphere
+\ui\panels\TestCatalogP
+anel.java:177: error: 
+illegal start of 
+expression
+    private void 
+deleteSelectedTest() {
+    ^
+3 errors
+Compilation failed

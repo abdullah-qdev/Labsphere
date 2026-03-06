@@ -1,0 +1,132 @@
+﻿Starting LabSphere - Laboratory Test Results Portal...
+Compiling...
+.\run.bat : src\main\ja
+va\labsphere\service\Au
+thService.java:46: 
+error: cannot find 
+symbol
+At line:1 char:218
++ ... -Recurse -Force 
+-ErrorAction 
+SilentlyContinue; 
+.\run.bat 2>&1 | Out-F 
+...
++                      
+                       
+       ~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (src\main\java   
+ \l...not find symb    
+ol:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+        patient.setEmai
+l(email);
+               ^
+  symbol:   method 
+setEmail(String)
+  location: variable 
+patient of type Patient
+src\main\java\labsphere
+\dao\PatientDAO.java:22
+: error: cannot find 
+symbol
+            
+stmt.setString(5, 
+patient.getEmail());
+                       
+              ^
+  symbol:   method 
+getEmail()
+  location: variable 
+patient of type Patient
+src\main\java\labsphere
+\dao\PatientDAO.java:53
+: error: cannot find 
+symbol
+            
+stmt.setString(5, 
+patient.getEmail());
+                       
+              ^
+  symbol:   method 
+getEmail()
+  location: variable 
+patient of type Patient
+src\main\java\labsphere
+\dao\PatientDAO.java:12
+2: error: cannot find 
+symbol
+            patient.set
+Email(rs.getString("ema
+il"));
+                   ^
+  symbol:   method 
+setEmail(String)
+  location: variable 
+patient of type Patient
+src\main\java\labsphere
+\dao\PatientDAO.java:12
+5: error: cannot find 
+symbol
+            
+patient.setEmail(null);
+                   ^
+  symbol:   method 
+setEmail(<null>)
+  location: variable 
+patient of type Patient
+src\main\java\labsphere
+\ui\PatientMainFrame.ja
+va:132: error: cannot 
+find symbol
+        String 
+defaultEmail = patient 
+!= null ? 
+patient.getEmail() : 
+"";
+                       
+                       
+         ^
+  symbol:   method 
+getEmail()
+  location: variable 
+patient of type Patient
+src\main\java\labsphere
+\ui\panels\PatientPanel
+.java:85: error: 
+cannot find symbol
+                       
+         p.getId(), 
+p.getFullName(), 
+p.getAge(), 
+p.getGender(), 
+p.getPhone(), 
+p.getEmail()
+                       
+                       
+                       
+                       
+          ^
+  symbol:   method 
+getEmail()
+  location: variable p 
+of type Patient
+src\main\java\labsphere
+\ui\panels\PatientPanel
+.java:129: error: 
+cannot find symbol
+                p.setEm
+ail(txtEmail.getText().
+trim());
+                 ^
+  symbol:   method 
+setEmail(String)
+  location: variable p 
+of type Patient
+8 errors
+Compilation failed

@@ -1,0 +1,45 @@
+﻿Starting LabSphere - Laboratory Test Results Portal...
+Compiling...
+.\run.bat : Note: src\m
+ain\java\labsphere\ui\t
+heme\CardFactory.java 
+uses or overrides a 
+deprecated API.
+At line:1 char:63
++ ... ame java -Force 
+-ErrorAction 
+SilentlyContinue; 
+.\run.bat 2>&1 | Out-F 
+...
++                      
+                       
+       ~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Note: src\mai   
+ n\...deprecated AP    
+I.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Note: Recompile with 
+-Xlint:deprecation for 
+details.
+Application starting...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Sample test data checked/seeded with high-quality imagery.

@@ -1,0 +1,6390 @@
+﻿Starting LabSphere - Laboratory Test Results Portal...
+Compiling...
+Application starting...
+[DB] Attempting SQLite fallback connection...
+.\run.bat : [DB] 
+Failed to connect to 
+MySQL: Communications 
+link failure
+At line:1 char:218
++ ... -Recurse -Force 
+-ErrorAction 
+SilentlyContinue; 
+.\run.bat 2>&1 | Out-F 
+...
++                      
+                       
+       ~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([DB] Failed t   
+ o ...ns link failu    
+re:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[DAO] Prepared SQL: INSERT INTO patients (full_name, age, gender, phone, email) VALUES (?, ?, ?, ?, ?)
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DAO] Before executeUpdate()...
+[DAO] After executeUpdate(). Rows affected: 1
+[DAO] Generated ID: 1
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for PatientPanel
+[UI] Fetching all patients from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for TestCatalogPanel
+[UI] Fetching all test catalogs from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+[DB] Attempting SQLite fallback connection...
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for HealthPackagePanel
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for ResultPanel
+[UI] Fetching all results from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Patients fetched successfully, updating JTable on EDT...
+[UI] Tests fetched successfully, updating JTable on EDT...
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] Results fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] 'Add Test' button clicked
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] Add Test dialog confirmed
+[UI] Calling TestService.addTestCatalog()...
+[Service] Validating TestCatalog before add...
+[Service] TestCatalog validation passed. Calling DAO...
+[DAO] Prepared SQL: INSERT INTO tests (test_name, test_code, category, unit, min_range, max_range) VALUES (?, ?, ?, ?, ?, ?)
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DAO] Before executeUpdate()...
+[DAO] After executeUpdate(). Rows affected: 1
+[DAO] Generated ID: 1
+[UI] Test added successfully.
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for TestCatalogPanel
+[UI] Fetching all test catalogs from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Tests fetched successfully, updating JTable on EDT...
+[UI] 'Add Test' button clicked
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] Add Test dialog confirmed
+[UI] Calling TestService.addTestCatalog()...
+[Service] Validating TestCatalog before add...
+[Service] TestCatalog validation passed. Calling DAO...
+[DAO] Prepared SQL: INSERT INTO tests (test_name, test_code, category, unit, min_range, max_range) VALUES (?, ?, ?, ?, ?, ?)
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DAO] Before executeUpdate()...
+[DAO] After executeUpdate(). Rows affected: 1
+[DAO] Generated ID: 2
+[UI] Test added successfully.
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for TestCatalogPanel
+[UI] Fetching all test catalogs from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Tests fetched successfully, updating JTable on EDT...
+[UI] 'Add Test' button clicked
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] Add Test dialog confirmed
+[UI] Calling TestService.addTestCatalog()...
+[Service] Validating TestCatalog before add...
+[Service] TestCatalog validation passed. Calling DAO...
+[DAO] Prepared SQL: INSERT INTO tests (test_name, test_code, category, unit, min_range, max_range) VALUES (?, ?, ?, ?, ?, ?)
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DAO] Before executeUpdate()...
+[DAO] After executeUpdate(). Rows affected: 1
+[DAO] Generated ID: 3
+[UI] Test added successfully.
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for TestCatalogPanel
+[UI] Fetching all test catalogs from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Tests fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for HealthPackagePanel
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] Register Sample dialog canceled
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+Exception in thread 
+"AWT-EventQueue-0" java
+.lang.IllegalArgumentEx
+ception: Invalid 
+sample status. Must be 
+'Collected', 'In 
+Progress', or 
+'Completed'.
+	at labsphere.service.S
+ampleService.validateSa
+mple(SampleService.java
+:72)
+	at labsphere.service.S
+ampleService.addSample(
+SampleService.java:21)
+	at labsphere.ui.Patien
+tMainFrame.bookSample(P
+atientMainFrame.java:14
+5)
+	at labsphere.ui.Patien
+tMainFrame.lambda$creat
+eBookingPanel$1(Patient
+MainFrame.java:106)
+	at java.desktop/javax.
+swing.AbstractButton.fi
+reActionPerformed(Abstr
+actButton.java:1972)
+	at java.desktop/javax.
+swing.AbstractButton$Ha
+ndler.actionPerformed(A
+bstractButton.java:2314
+)
+	at java.desktop/javax.
+swing.DefaultButtonMode
+l.fireActionPerformed(D
+efaultButtonModel.java:
+407)
+	at java.desktop/javax.
+swing.DefaultButtonMode
+l.setPressed(DefaultBut
+tonModel.java:262)
+	at java.desktop/javax.
+swing.plaf.basic.BasicB
+uttonListener.mouseRele
+ased(BasicButtonListene
+r.java:279)
+	at java.desktop/java.a
+wt.Component.processMou
+seEvent(Component.java:
+6621)
+	at java.desktop/javax.
+swing.JComponent.proces
+sMouseEvent(JComponent.
+java:3398)
+	at java.desktop/java.a
+wt.Component.processEve
+nt(Component.java:6386)
+	at java.desktop/java.a
+wt.Container.processEve
+nt(Container.java:2266)
+	at java.desktop/java.a
+wt.Component.dispatchEv
+entImpl(Component.java:
+4996)
+	at java.desktop/java.a
+wt.Container.dispatchEv
+entImpl(Container.java:
+2324)
+	at java.desktop/java.a
+wt.Component.dispatchEv
+ent(Component.java:4828
+)
+	at java.desktop/java.a
+wt.LightweightDispatche
+r.retargetMouseEvent(Co
+ntainer.java:4948)
+	at java.desktop/java.a
+wt.LightweightDispatche
+r.processMouseEvent(Con
+tainer.java:4575)
+	at java.desktop/java.a
+wt.LightweightDispatche
+r.dispatchEvent(Contain
+er.java:4516)
+	at java.desktop/java.a
+wt.Container.dispatchEv
+entImpl(Container.java:
+2310)
+	at java.desktop/java.a
+wt.Window.dispatchEvent
+Impl(Window.java:2780)
+	at java.desktop/java.a
+wt.Component.dispatchEv
+ent(Component.java:4828
+)
+	at java.desktop/java.a
+wt.EventQueue.dispatchE
+ventImpl(EventQueue.jav
+a:775)
+	at java.desktop/java.a
+wt.EventQueue$4.run(Eve
+ntQueue.java:720)
+	at java.desktop/java.a
+wt.EventQueue$4.run(Eve
+ntQueue.java:714)
+	at java.base/java.secu
+rity.AccessController.d
+oPrivileged(AccessContr
+oller.java:400)
+	at java.base/java.secu
+rity.ProtectionDomain$J
+avaSecurityAccessImpl.d
+oIntersectionPrivilege(
+ProtectionDomain.java:8
+7)
+	at java.base/java.secu
+rity.ProtectionDomain$J
+avaSecurityAccessImpl.d
+oIntersectionPrivilege(
+ProtectionDomain.java:9
+8)
+	at java.desktop/java.a
+wt.EventQueue$5.run(Eve
+ntQueue.java:747)
+	at java.desktop/java.a
+wt.EventQueue$5.run(Eve
+ntQueue.java:745)
+	at java.base/java.secu
+rity.AccessController.d
+oPrivileged(AccessContr
+oller.java:400)
+	at java.base/java.secu
+rity.ProtectionDomain$J
+avaSecurityAccessImpl.d
+oIntersectionPrivilege(
+ProtectionDomain.java:8
+7)
+	at java.desktop/java.a
+wt.EventQueue.dispatchE
+vent(EventQueue.java:74
+4)
+	at java.desktop/java.a
+wt.EventDispatchThread.
+pumpOneEventForFilters(
+EventDispatchThread.jav
+a:203)
+	at java.desktop/java.a
+wt.EventDispatchThread.
+pumpEventsForFilter(Eve
+ntDispatchThread.java:1
+24)
+	at java.desktop/java.a
+wt.EventDispatchThread.
+pumpEventsForHierarchy(
+EventDispatchThread.jav
+a:113)
+	at java.desktop/java.a
+wt.EventDispatchThread.
+pumpEvents(EventDispatc
+hThread.java:109)
+	at java.desktop/java.a
+wt.EventDispatchThread.
+pumpEvents(EventDispatc
+hThread.java:101)
+	at java.desktop/java.a
+wt.EventDispatchThread.
+run(EventDispatchThread
+.java:90)
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Database Connected Successfully to SQLite Fallback
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+[DB] Attempting SQLite fallback connection...
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+[DB] Attempting SQLite fallback connection...
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+[DB] Attempting SQLite fallback connection...
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+[DB] Attempting SQLite fallback connection...
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Attempting SQLite fallback connection...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...
+[UI] refreshTable() called for SamplePanel
+[UI] Fetching all samples from DB...
+[DB] Failed to connect 
+to MySQL: 
+Communications link 
+failure
+
+The last packet sent 
+successfully to the 
+server was 0 
+milliseconds ago. The 
+driver has not 
+received any packets 
+from the server.
+[DB] Attempting SQLite fallback connection...
+[DB] Database Connected Successfully to SQLite Fallback
+[UI] Samples fetched successfully, updating JTable on EDT...

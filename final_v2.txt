@@ -1,0 +1,202 @@
+﻿Starting LabSphere - Laboratory Test Results Portal...
+Compiling...
+.\run.bat : src\main\java\l
+absphere\ui\AdminMainFrame.
+java:50: error: cannot 
+find symbol
+At line:1 char:63
++ ... ame java -Force 
+-ErrorAction 
+SilentlyContinue; 
+.\run.bat 2>&1 | Out-F ...
++                          
+                          
+~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecifi    ed: 
+(src\main\java    \l...not 
+find symb    ol:String) 
+[], Rem    oteException
+    + FullyQualifiedEr    
+rorId : NativeComm    
+andError
+ 
+            ThemeManager.to
+ggleDarkMode();
+            ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+AdminMainFrame
+src\main\java\labsphere\ui\
+AdminMainFrame.java:52: 
+error: cannot find symbol
+            btnToggleTheme.
+setText(ThemeManager.isDark
+Mode() ? "? Light" : "? 
+Dark");
+                           
+        ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+AdminMainFrame
+src\main\java\labsphere\ui\
+LoginFrame.java:26: error: 
+cannot find symbol
+        mainPanel.setBackgr
+ound(ThemeManager.getBackgr
+ound());
+                           
+     ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+LoginFrame
+src\main\java\labsphere\ui\
+LoginFrame.java:35: error: 
+cannot find symbol
+        logoLabel.setForegr
+ound(ThemeManager.TEAL_PRIM
+ARY);
+                           
+     ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+LoginFrame
+src\main\java\labsphere\ui\
+LoginFrame.java:40: error: 
+cannot find symbol
+        titleLabel.setForeg
+round(ThemeManager.TEAL_PRI
+MARY);
+                           
+      ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+LoginFrame
+src\main\java\labsphere\ui\
+LoginFrame.java:45: error: 
+cannot find symbol
+        subtitleLabel.setFo
+reground(ThemeManager.getSu
+btextColor());
+                           
+         ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+LoginFrame
+src\main\java\labsphere\ui\
+LoginFrame.java:174: 
+error: cannot find symbol
+        lbl.setForeground(T
+hemeManager.getSubtextColor
+());
+                          ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+LoginFrame
+src\main\java\labsphere\ui\
+panels\DashboardPanel.java:
+23: error: cannot find 
+symbol
+        titleLabel.setForeg
+round(ThemeManager.TEAL_PRI
+MARY);
+                           
+      ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+DashboardPanel
+src\main\java\labsphere\ui\
+panels\DashboardPanel.java:
+44: error: cannot find 
+symbol
+        UIHelper.makeSecond
+aryButton(btnRefresh);
+        ^
+  symbol:   variable 
+UIHelper
+  location: class 
+DashboardPanel
+src\main\java\labsphere\ui\
+panels\DashboardPanel.java:
+58: error: cannot find 
+symbol
+        JPanel card = 
+UIHelper.createCard();
+                      ^
+  symbol:   variable 
+UIHelper
+  location: class 
+DashboardPanel
+src\main\java\labsphere\ui\
+panels\DashboardPanel.java:
+66: error: cannot find 
+symbol
+        titleLabel.setForeg
+round(ThemeManager.getSubte
+xtColor());
+                           
+      ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+DashboardPanel
+src\main\java\labsphere\ui\
+panels\DashboardPanel.java:
+69: error: cannot find 
+symbol
+        valueLabel.setForeg
+round(ThemeManager.TEAL_PRI
+MARY);
+                           
+      ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+DashboardPanel
+src\main\java\labsphere\ui\
+panels\HealthPackagePanel.j
+ava:108: error: cannot 
+find symbol
+        checkboxPanel.setBa
+ckground(ThemeManager.getCa
+rdBackground());
+                           
+         ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+HealthPackagePanel
+src\main\java\labsphere\ui\
+panels\HealthPackagePanel.j
+ava:115: error: cannot 
+find symbol
+            cb.setForegroun
+d(ThemeManager.getTextColor
+());
+                           
+  ^
+  symbol:   variable 
+ThemeManager
+  location: class 
+HealthPackagePanel
+src\main\java\labsphere\ui\
+panels\TestCatalogPanel.jav
+a:50: error: cannot find 
+symbol
+                setForegrou
+nd(ThemeManager.TEAL_PRIMAR
+Y);
+                           
+   ^
+  symbol: variable 
+ThemeManager
+15 errors
+Compilation failed
