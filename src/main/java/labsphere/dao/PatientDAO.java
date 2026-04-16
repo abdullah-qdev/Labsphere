@@ -29,7 +29,15 @@ public class PatientDAO {
                 try (ResultSet generatedKeys = stmt.getGeneratedKeys()) {
                     if (generatedKeys.next()) {
                         patient.setId(generatedKeys.getInt(1));
-                        System.out.println("[DAO] Generated ID: " + patient.getId());
+                        System.out.println("[DAO] Generated Patient ID: " + patient.getId());
+                    } else {
+                        // Fallback for some SQLite drivers
+                        try (ResultSet rs = conn.createStatement().executeQuery("SELECT last_insert_rowid()")) {
+                            if (rs.next()) {
+                                patient.setId(rs.getInt(1));
+                                System.out.println("[DAO] Fallback Generated Patient ID: " + patient.getId());
+                            }
+                        }
                     }
                 }
                 return true;

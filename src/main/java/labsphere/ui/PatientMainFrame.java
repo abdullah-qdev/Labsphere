@@ -217,6 +217,8 @@ public class PatientMainFrame extends JFrame {
     
     private void bookSample(int testId) {
         Integer patientId = SessionManager.getCurrentUser() != null ? SessionManager.getCurrentUser().getPatientId() : null;
+        System.out.println("[DEBUG] bookSample() triggered. TestID: " + testId + ", PatientID from session: " + patientId);
+        
         if (patientId == null) {
             JOptionPane.showMessageDialog(this, "Administrators cannot book tests in Preview Mode.", "Preview Mode", JOptionPane.INFORMATION_MESSAGE);
             return;
@@ -241,23 +243,34 @@ public class PatientMainFrame extends JFrame {
         s.setPatientId(patientId);
         s.setTestId(testId);
         s.setStatus("Pending Collection");
-        if (sampleService.addSample(s)) {
-            EmailService.sendBookingConfirmation(emailInput, patient != null ? patient.getFullName() : "Patient", testName, s.getId());
-            
-            JTextPane slipPane = new JTextPane();
-            slipPane.setContentType("text/html");
-            slipPane.setText("<html><body style='font-family:Segoe UI; padding:10px;'>" +
-                "<h2 style='color:#0097A7;'>Booking Confirmed!</h2>" +
-                "<p>Successfully booked: <b>" + testName + "</b></p>" +
-                "<p>Patient ID: <b>" + patientId + "</b></p>" +
-                "<p>A digital receipt has been sent to: <br/><i>" + emailInput + "</i></p>" +
-                "<hr/><p style='font-size:10px; color:gray;'>Our phlebotomist will contact you shortly for home collection.</p>" +
-                "</body></html>");
-            slipPane.setEditable(false);
-            slipPane.setOpaque(false);
-            
-            JOptionPane.showMessageDialog(this, slipPane, "Confirmation", JOptionPane.PLAIN_MESSAGE);
-            if (refreshSamplesAction != null) refreshSamplesAction.run();
+        
+        try {
+            System.out.println("[DEBUG] Saving sample to DB...");
+            if (sampleService.addSample(s)) {
+                System.out.println("[DEBUG] Sample saved successfully. ID: " + s.getId() + ". Sending email to: " + emailInput);
+                EmailService.sendBookingConfirmation(emailInput, patient != null ? patient.getFullName() : "Patient", testName, s.getId());
+                
+                JTextPane slipPane = new JTextPane();
+                slipPane.setContentType("text/html");
+                slipPane.setText("<html><body style='font-family:Segoe UI; padding:10px;'>" +
+                    "<h2 style='color:#0097A7;'>Booking Confirmed!</h2>" +
+                    "<p>Successfully booked: <b>" + testName + "</b></p>" +
+                    "<p>Patient ID: <b>" + patientId + "</b></p>" +
+                    "<p>A digital receipt has been sent to: <br/><i>" + emailInput + "</i></p>" +
+                    "<hr/><p style='font-size:10px; color:gray;'>Our phlebotomist will contact you shortly for home collection.</p>" +
+                    "</body></html>");
+                slipPane.setEditable(false);
+                slipPane.setOpaque(false);
+                
+                JOptionPane.showMessageDialog(this, slipPane, "Confirmation", JOptionPane.PLAIN_MESSAGE);
+                if (refreshSamplesAction != null) refreshSamplesAction.run();
+            } else {
+                JOptionPane.showMessageDialog(this, "Failed to save booking. Please try again or contact support.", "Booking Error", JOptionPane.ERROR_MESSAGE);
+            }
+        } catch (Exception ex) {
+            System.err.println("[UI] Exception during booking: " + ex.getMessage());
+            ex.printStackTrace();
+            JOptionPane.showMessageDialog(this, "A system error occurred: " + ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);
         }
     }
     

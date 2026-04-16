@@ -71,7 +71,7 @@ public class ResultPanel extends JPanel {
         loadResults();
     }
 
-    private void loadResults() {
+    public void loadResults() {
         refreshTable();
     }
 

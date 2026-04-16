@@ -9,15 +9,25 @@ import java.util.Properties;
 
 public class EmailService {
 
-    // Hardcoded dummy configuration for demonstration (Requires configuring a real SMTP or app password)
-    private static final String SMTP_HOST = "smtp.gmail.com";
-    private static final String SMTP_PORT = "587";
-    private static final String USERNAME = "labsphere.noreply@gmail.com"; 
-    private static final String APP_PASSWORD = "dummy_password_xyz"; 
+    // =========================================================================
+    // REAL SMTP CONFIGURATION (Fill these to enable real emails)
+    // =========================================================================
     
-    // Config option to toggle between real network email sending and local file mocking
-    private static final boolean MOCK_MODE = true; 
-
+    // For GMAIL: Use "smtp.gmail.com" and port "587"
+    // For BREVO: Use "smtp-relay.brevo.com" and port "587"
+    private static final String SMTP_HOST = "smtp.gmail.com"; 
+    private static final String SMTP_PORT = "587";
+    
+    // YOUR EMAIL ADDRESS
+    private static final String USERNAME = "essent.coreconnect@gmail.com"; 
+    
+    // YOUR APP PASSWORD (NOT your regular login password)
+    // Get Gmail App Password here: https://myaccount.google.com/apppasswords
+    private static final String APP_PASSWORD = "Essent@2026"; 
+    
+    // SET TO 'false' TO START SENDING REAL EMAILS
+    private static final boolean MOCK_MODE = false; 
+    // =========================================================================
     public static boolean sendBookingConfirmation(String toEmail, String patientName, String testName, int sampleId) {
         if (toEmail == null || toEmail.trim().isEmpty()) {
             System.err.println("[EmailService] No email provided. Skipping email delivery.");

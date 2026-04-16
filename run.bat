@@ -10,7 +10,7 @@ set PATH=%MachinePath%;%UserPath%;%PATH%
 
 REM Compile the project
 echo Compiling...
-javac -cp "d:\Labsphere\lib\*" -d target\classes -sourcepath src\main\java src\main\java\labsphere\Main.java src\main\java\labsphere\ui\*.java src\main\java\labsphere\ui\panels\*.java src\main\java\labsphere\dao\*.java src\main\java\labsphere\service\*.java src\main\java\labsphere\util\*.java src\main\java\labsphere\model\*.java src\main\java\labsphere\ui\theme\*.java
+javac -cp "d:\Labsphere\lib\*" -d target\classes -sourcepath src\main\java src\main\java\labsphere\Main.java src\main\java\labsphere\ui\*.java src\main\java\labsphere\ui\panels\*.java src\main\java\labsphere\ui\components\*.java src\main\java\labsphere\dao\*.java src\main\java\labsphere\service\*.java src\main\java\labsphere\util\*.java src\main\java\labsphere\model\*.java src\main\java\labsphere\ui\theme\*.java
 
 if %ERRORLEVEL% NEQ 0 (
     echo Compilation failed!

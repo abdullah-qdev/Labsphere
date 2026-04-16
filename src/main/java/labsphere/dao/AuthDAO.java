@@ -50,6 +50,12 @@ public class AuthDAO {
                 try (ResultSet keys = stmt.getGeneratedKeys()) {
                     if (keys.next()) {
                         user.setId(keys.getInt(1));
+                    } else {
+                        try (ResultSet rs = conn.createStatement().executeQuery("SELECT last_insert_rowid()")) {
+                            if (rs.next()) {
+                                user.setId(rs.getInt(1));
+                            }
+                        }
                     }
                 }
                 return true;

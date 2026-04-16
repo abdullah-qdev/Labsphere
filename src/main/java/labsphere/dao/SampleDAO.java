@@ -32,6 +32,14 @@ public class SampleDAO {
                     if (generatedKeys.next()) {
                         sample.setId(generatedKeys.getInt(1));
                         System.out.println("[DAO] Generated Sample ID: " + sample.getId());
+                    } else {
+                        // Fallback for some SQLite drivers
+                        try (ResultSet rs = conn.createStatement().executeQuery("SELECT last_insert_rowid()")) {
+                            if (rs.next()) {
+                                sample.setId(rs.getInt(1));
+                                System.out.println("[DAO] Fallback Generated Sample ID: " + sample.getId());
+                            }
+                        }
                     }
                 }
                 return true;

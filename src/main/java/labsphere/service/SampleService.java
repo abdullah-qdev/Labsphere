@@ -68,8 +68,9 @@ public class SampleService {
         String s = sample.getStatus().trim();
         if (!s.equalsIgnoreCase("Collected") && 
             !s.equalsIgnoreCase("In Progress") && 
-            !s.equalsIgnoreCase("Completed")) {
-            throw new IllegalArgumentException("Invalid sample status. Must be 'Collected', 'In Progress', or 'Completed'.");
+            !s.equalsIgnoreCase("Completed") &&
+            !s.equalsIgnoreCase("Pending Collection")) {
+            throw new IllegalArgumentException("Invalid sample status. Must be 'Pending Collection', 'Collected', 'In Progress', or 'Completed'.");
         }
     }
 }

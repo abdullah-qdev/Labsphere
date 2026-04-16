@@ -83,11 +83,10 @@ public class AdminMainFrame extends JFrame {
             Component selected = tabbedPane.getSelectedComponent();
             if (selected instanceof DashboardPanel) ((DashboardPanel) selected).refreshData();
             else if (selected instanceof SamplePanel) {
-                // SamplePanel already has its own timer, but we call reload to be sure
-                // Using reflection or checking for a common refresh interface would be cleaner,
-                // but since all panels have different refresh method names, we handle the known ones.
+                ((SamplePanel) selected).loadSamples();
+            } else if (selected instanceof ResultPanel) {
+                ((ResultPanel) selected).loadResults();
             }
-            // Add other panel refreshes if they expose a public refresh method
         });
         syncTimer.start();
     }

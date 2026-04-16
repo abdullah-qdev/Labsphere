@@ -75,7 +75,7 @@ public class SamplePanel extends JPanel {
         autoRefreshTimer.start();
     }
 
-    private void loadSamples() {
+    public void loadSamples() {
         refreshTable();
     }
 
@@ -127,7 +127,7 @@ public class SamplePanel extends JPanel {
 
         JComboBox<Patient> cbPatients = new JComboBox<>(patients.toArray(new Patient[0]));
         JComboBox<TestCatalog> cbTests = new JComboBox<>(tests.toArray(new TestCatalog[0]));
-        JComboBox<String> cbStatus = new JComboBox<>(new String[]{"Collected", "In Progress", "Completed"});
+        JComboBox<String> cbStatus = new JComboBox<>(new String[]{"Pending Collection", "Collected", "In Progress", "Completed"});
 
         JPanel panel = new JPanel(new GridBagLayout());
         GridBagConstraints gbc = new GridBagConstraints();
@@ -191,7 +191,7 @@ public class SamplePanel extends JPanel {
                 return;
             }
 
-            JComboBox<String> cbStatus = new JComboBox<>(new String[]{"Collected", "In Progress", "Completed"});
+            JComboBox<String> cbStatus = new JComboBox<>(new String[]{"Pending Collection", "Collected", "In Progress", "Completed"});
             cbStatus.setSelectedItem(s.getStatus());
             
             JPanel panel = new JPanel(new GridLayout(1, 2));
